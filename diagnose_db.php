@@ -1,0 +1,1 @@
+<?php require "config/database.php"; $q = $conn->prepare("SELECT COUNT(*) as total FROM advertisements WHERE user_id = ?"); var_dump($q); if (!$q) { echo "ERROR: " . $conn->error . "\n"; } else { echo "OK\n"; } ?>
